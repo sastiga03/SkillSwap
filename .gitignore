@@ -1,0 +1,23 @@
+# Dependencies & build outputs
+**/node_modules/
+**/dist/
+.vite/
+**/target/
+
+# Local secrets & environment files
+.env
+.env.*
+!.env.example
+**/application-local.properties
+
+# IDE & Eclipse metadata
+.idea/
+*.iml
+**/.settings/
+**/.classpath
+**/.project
+
+# OS & Logs
+.DS_Store
+Thumbs.db
+**/*.log
